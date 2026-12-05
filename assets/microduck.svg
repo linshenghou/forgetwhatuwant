@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="73" viewBox="0 0 142 73" shape-rendering="crispEdges">
+  <title>兩隻像素 Microduck，一隻站立，一隻抬腳向前走</title>
+  <style>
+    .ink { fill: #333130 }
+    .motor { fill: #68645e }
+    .steel { fill: #a39a87 }
+    .ivory { fill: #f4e9ce }
+    .shadow { fill: #c8b99e }
+    .glint { fill: #fff8e3 }
+    .teal { fill: #76b7ad }
+    .pale { fill: #aedcd0 }
+    .orange { fill: #e58243 }
+    .gold { fill: #f5bb61 }
+  </style>
+  <defs>
+    <g id="servo">
+      <path class="ink" d="M2 0h5v1h2v2h1v4H9v2H7v1H2V9H0V2h2z"/>
+      <path class="steel" d="M3 2h4v1h1v4H6v1H3V7H2V3h1z"/>
+      <path class="motor" d="M4 4h2v2H4z"/>
+      <path class="glint" d="M3 2h2v1H3z"/>
+    </g>
+    <g id="eye">
+      <path class="ink" d="M3 0h7v1h2v2h1v7h-1v2h-2v1H3v-1H1v-2H0V3h1V1h2z"/>
+      <path fill="currentColor" d="M4 1h5v1h2v2h1v5h-1v2H9v1H4v-1H2V9H1V4h1V2h2z"/>
+      <path class="ink" d="M5 3h3v1h2v5H8v1H5V9H4V8H3V5h1V4h1z"/>
+      <path class="motor" d="M6 5h2v2H6z"/>
+      <path class="glint" d="M4 4h2v2H4z"/>
+    </g>
+  </defs>
+
+  <!-- Standing robot, with a long servo neck and a closed beak. -->
+  <g transform="translate(7 0)">
+    <path fill="#e6dfd1" d="M3 66h7v-1h30v1h7v2H3z"/>
+    <path class="ink" d="M19 41h8v7h-2v5h-3v6h-2v3h4v1h3v3H10v-2H9v-3h3v-4h2v-6h2v-6h3z"/>
+    <path class="motor" d="M19 46h4v4h-3v6h-3v4h-2v-4h1v-5h3z"/>
+    <path class="teal" d="M11 62h7v1h6v2H11z"/>
+    <path class="ink" d="M30 41h9v7h-2v7h-2v4h1v3h5v1h3v4h-2v1H25v-2h-2v-5h3v-4h2V46h2z"/>
+    <path class="steel" d="M31 46h4v5h-1v5h-3v3h-2v-5h2z"/>
+    <path class="ivory" d="M30 49h3v4h-1v3h-3v-4h1z"/>
+    <path class="motor" d="M28 57h5v4h2v2h-9v-2h2z"/>
+    <path class="orange" d="M25 63h4v-1h4v1h3v1h6v2H25z"/>
+    <path class="gold" d="M30 63h4v1h-4z"/>
+    <path class="ink" d="M13 35h4v-2h12v1h5v2h3v7h-2v4H18v-2h-5v-2h-2v-6h2z"/>
+    <path class="teal" d="M14 36h3v-2h12v2h3v2h2v4h-3v1H15v-1h-2v-4h1z"/>
+    <path class="pale" d="M17 35h11v1h-9v1h-5v-1h3z"/>
+    <path class="motor" d="M17 44h12v2H18v-1h-1z"/>
+    <use href="#servo" x="29" y="40"/>
+    <path class="ink" d="M22 21h9v5h-1v8h-2v3h-6v-3h-2v-6h2z"/>
+    <path class="motor" d="M23 26h5v3h-5zm-1 5h5v3h-5z"/>
+    <path class="steel" d="M24 26h2v2h-2zm0 5h2v2h-2z"/>
+    <path class="ink" d="M16 3h14v1h4v1h3v2h3v3h2v4h1v9h-2v2h-4v2H16v-1h-4v-2H9v-3H8v-9h1V9h2V6h2V4h3z"/>
+    <path class="teal" d="M16 5h11v1h5v3h-9v2h-3v4h-2v6h-7v-2H9v-6h2V9h2V7h3z"/>
+    <path class="pale" d="M15 7h3V5h8v1h-6v2h-5z"/>
+    <path class="ivory" d="M24 7h9v1h4v2h2v3h2v8H19v-7h2v-4h3z"/>
+    <path class="shadow" d="M19 17h2v3h20v2H19z"/>
+    <path class="glint" d="M23 10h2V8h6v1h-6v2h-2z"/>
+    <use href="#eye" x="25" y="8" color="#ec9640"/>
+    <path class="ink" d="M38 17h2v2h-2zM9 20h8v2h25v2H18v-1h-6v-1H9z"/>
+    <path class="orange" d="M10 21h5v1h4v1h21v1h-4v1H17v-1h-4v-1h-3z"/>
+    <path class="gold" d="M20 23h19v1H20z"/>
+  </g>
+
+  <!-- A second robot leans into a step. Its raised foot and open beak face left. -->
+  <g transform="translate(71 0)">
+    <path fill="#e6dfd1" d="M10 67h12v-1h25v1h5v2H10z"/>
+    <path class="ink" d="M40 41h8v5h1v6h-2v5h-2v4h1v3h4v2h1v2H32v-2h-2v-3h4v-3h3v-6h2v-6h1z"/>
+    <path class="motor" d="M43 46h3v7h-2v5h-3v4h-3v-5h3v-6h2z"/>
+    <path class="ivory" d="M44 48h3v5h-2v2h-2v-5h1z"/>
+    <path class="orange" d="M35 63h6v-2h3v3h3v2H32v-1h3z"/>
+    <path class="ink" d="M30 41h9v6h-2v4h-5v3h-8v3h-2v3h-3v1H9v-2H7v-4h2v-2h8v-4h5v-3h7v-3h1z"/>
+    <path class="steel" d="M29 47h6v3h-5v2h-8v2h-3v-3h4v-2h6z"/>
+    <path class="motor" d="M18 52h4v4h-3v2h-6v-3h5z"/>
+    <path class="teal" d="M10 55h4v1h4v2h-2v1h-6v-1H9v-2h1z"/>
+    <path class="pale" d="M10 55h4v1h-4z"/>
+    <path class="ink" d="M29 33h12v1h6v2h3v2h2v5h-2v3h-5v2H32v-2h-5v-3h-2v-6h2v-2h2z"/>
+    <path class="orange" d="M29 35h12v1h6v2h3v5h-4v2h-9v-2h-8v-2h-2v-4h2z"/>
+    <path class="gold" d="M30 35h11v1h5v1H33v1h-4v-2h1z"/>
+    <use href="#servo" x="29" y="40"/>
+    <path class="ink" d="M24 22h7v4h2v4h3v6h-7v-3h-3v-4h-3v-5h1z"/>
+    <path class="motor" d="M26 25h4v4h-3zm3 6h4v3h-4z"/>
+    <path class="steel" d="M26 25h2v2h-2zm4 6h2v2h-2z"/>
+    <path class="ink" d="M16 6h12v1h4v1h3v2h3v3h2v3h1v8h-2v3h-4v2h-7v-1H14v-2H9v-2H6v-3H5v-5h2v-4h3V9h3V7h3z"/>
+    <path class="ivory" d="M16 8h12v1h4v2h3v3h2v6h-8v2H9v-2H7v-4h2v-3h2v-2h3V9h2z"/>
+    <path class="shadow" d="M30 10h3v2h3v2h2v7h-4v1h-5v-3h2v-6h-1z"/>
+    <path class="glint" d="M15 10h3V8h7v1h-6v2h-4z"/>
+    <path class="motor" d="M34 15h3v4h-3z"/>
+    <use href="#eye" x="13" y="10" color="#82c8bd"/>
+    <path class="ink" d="M7 18h2v2H7zM6 21h21v-1h7v-1h5v3h-6v2H13v-1H6z"/>
+    <path class="orange" d="M7 21h20v-1h8v-1h4v2h-6v1H9v1H7z"/>
+    <path class="gold" d="M10 21h16v1H10z"/>
+    <path class="ink" d="M10 26h12v-1h9v-2h7v2h-3v2h-6v2H16v-1h-6z"/>
+    <path class="gold" d="M12 26h11v-1h9v-1h4v1h-4v2H15v-1z"/>
+  </g>
+</svg>
