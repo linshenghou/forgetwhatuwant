@@ -1,6 +1,6 @@
 # Hi, I'm Linsheng Hou! ☯️
 
-I am a passionate Robotics engineer graduated from ZJU. My journey involves delving into the world of Robotics science, exploring new ideas, and sharing my insights with the community.
+I develop UMI hardware for recording human demonstrations at Poke Robotics in Beijing and work on policy post-training for three-fingered robotic hands. I graduated from Zhejiang University and previously built a dual-arm strawberry-picking system in Hangzhou.
 
 [Publications and experience](https://linshenghou.github.io/linshenghou/)
 
@@ -14,7 +14,8 @@ I am a passionate Robotics engineer graduated from ZJU. My journey involves delv
 
 ## 🚀 About Me
 
-- 🔭 I'm currently working at HIC.
+- 🔭 **Poke Robotics, Beijing** (June 2026–present). I work on gripper hardware, tracking and calibration, and policy deployment.
+- **HIC, Zhejiang University, Hangzhou.** Research intern (July 2024–January 2025), then robotics engineer (February 2025–June 2026). I led development of the Piper dual-arm picking system and designed grippers for the SROI data collection device.
 - 🌐 **Contributor to [huggingface/lerobot](https://github.com/huggingface/lerobot)**.
 
 [![LeRobot - GitHub Stars](https://img.shields.io/github/stars/huggingface/lerobot?label=lerobot%20stars&style=social)](https://github.com/huggingface/lerobot)

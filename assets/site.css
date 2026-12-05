@@ -57,21 +57,28 @@ h1 { margin: 8px 0 14px; font-size: clamp(39px, 5.5vw, 66px); line-height: 1.12;
 .section-heading h2 { font-size: 27px; margin: 0; line-height: 1.45; }
 .section-heading span { font: 13px/1.3 var(--mono); color: var(--muted); }
 main section + section { margin-top: 29px; }
-.papers, .experience { margin: 0; padding: 0; }
-.papers { list-style: none; }
-.papers li, .experience > div { display: grid; grid-template-columns: 63px minmax(0, 1fr); gap: 14px; border-bottom: 1px solid var(--line); }
-.papers li { padding-block: 17px; }
-.year, .experience dt { color: var(--accent); font: 16px/1.6 var(--pixel); }
+.papers, .experience { margin: 0; padding: 0; list-style: none; }
+.papers li { display: grid; grid-template-columns: 63px minmax(0, 1fr); gap: 14px; padding-block: 17px; border-bottom: 1px solid var(--line); }
+.year, .period { color: var(--accent); font: 16px/1.6 var(--pixel); }
 .papers h3 { margin: 0; font: 600 18px/1.4 system-ui, sans-serif; text-wrap: pretty; }
 .papers h3 a { text-decoration-thickness: 1px; text-decoration-color: #bdb5a6; }
 .papers h3 a:hover { text-decoration-color: currentColor; }
 .authors, .publication { margin: 4px 0 0; font: 14px/1.5 system-ui, sans-serif; color: var(--muted); }
-.authors strong, .experience strong { color: var(--ink); font-weight: 650; }
-.publication a, .experience a { color: var(--accent); white-space: nowrap; }
-.experience > div { align-items: baseline; padding-block: 10px; }
-.experience dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; margin: 0; font-size: 15px; }
-.experience dd span { color: var(--muted); }
-.experience a { font: 13px/1.6 var(--mono); }
+.authors strong { color: var(--ink); font-weight: 650; }
+.publication a, .experience a, .open-source a { color: var(--accent); white-space: nowrap; }
+.experience > li { display: grid; grid-template-columns: 143px minmax(0, 1fr); gap: 15px; padding-block: 19px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.period { margin: 0; white-space: nowrap; }
+.job h3 { margin: 0; font-size: 18px; line-height: 1.55; text-wrap: pretty; }
+.job h3 small { display: inline-block; margin-inline-start: 8px; font-size: 13px; font-weight: 400; color: var(--muted); }
+.job p { margin: 7px 0; max-width: 44em; font-size: 15px; }
+.roles { display: flex; flex-wrap: wrap; gap: 2px 18px; list-style: none; padding: 0; margin: 4px 0; font-size: 14px; }
+.roles span { font: 12px var(--mono); color: var(--muted); white-space: nowrap; }
+.job details { font-size: 14px; }
+.job summary { color: var(--accent); width: fit-content; cursor: pointer; padding-block: 4px; }
+.job summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.job details ul { margin: 4px 0; padding-left: 1.3em; max-width: 45em; }
+.job details li + li { margin-top: 6px; }
+.open-source { margin: 0; padding-block: 13px; border-bottom: 1px solid var(--line); font-size: 14px; }
 .footer { gap: 12px; padding-block: 18px 25px; color: var(--muted); font: 14px/1.6 var(--pixel); }
 .footer a { text-decoration: none; }
 
@@ -87,6 +94,6 @@ main section + section { margin-top: 29px; }
   .section-heading h2 { font-size: 24px; }
   .papers li { grid-template-columns: 1fr; gap: 4px; padding-block: 15px; }
   .papers h3 { font-size: 17px; }
-  .experience > div { grid-template-columns: 42px minmax(0, 1fr); gap: 10px; }
-  .experience dd { column-gap: 10px; }
+  .experience > li { grid-template-columns: minmax(0, 1fr); gap: 3px; padding-block: 15px; }
+  .roles { flex-direction: column; }
 }
